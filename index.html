@@ -881,6 +881,7 @@
       toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
       label.textContent = dark ? 'Light' : 'Dark';
     }
+    document.documentElement.setAttribute('data-theme', 'light');
     syncToggle();
     toggle.addEventListener('click', function () {
       var dark = document.documentElement.getAttribute('data-theme') === 'dark';
